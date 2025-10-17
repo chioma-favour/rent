@@ -228,17 +228,17 @@ export default function Landing() {
                 {/* Horizontal scrollable gallery */}
                 <div className="flex justify-center gap-4 overflow-x-auto p-2 md:p-4">
                   <img
-                    src="/view1.jpg"
+                    src="/bg8.jpg"
                     alt="Our Team 1"
                     className="w-40 h-32 md:w-56 md:h-40 object-cover rounded-xl shadow-md"
                   />
                   <img
-                    src="/view2.jpg"
+                    src="/bg9.jpg"
                     alt="Our Team 2"
                     className="w-40 h-32 md:w-56 md:h-40 object-cover rounded-xl shadow-md"
                   />
                   <img
-                    src="/veiw3.jpg"
+                    src="/bg10.jpg"
                     alt="Our Team 3"
                     className="w-40 h-32 md:w-56 md:h-40 object-cover rounded-xl shadow-md"
                   />
