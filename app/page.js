@@ -33,7 +33,7 @@ export default function Landing() {
         {/* CTA Button */}
         <div className="mt-8">
           <Link
-            href="/apartments"
+            href="/dashboard/apartments"
             className="px-5 md:px-6 py-3 bg-gray-600 text-white font-semibold rounded-xl shadow-lg hover:bg-gray-700 transition"
           >
             Book Now
@@ -100,7 +100,7 @@ export default function Landing() {
 
           {/* Slide 2 */}
           <SwiperSlide>
-            <Link href="/apartments#lagos">
+            <Link href="/dashboard/apartments">
               <div className="cursor-pointer bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105">
                 <div className="relative w-full h-48 md:h-56">
                   <Image
@@ -127,7 +127,7 @@ export default function Landing() {
 
           {/* Slide 3 */}
           <SwiperSlide>
-            <Link href="/apartments#enugu">
+            <Link href="/dashboard/apartments">
               <div className="cursor-pointer bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105">
                 <div className="relative w-full h-48 md:h-56">
                   <Image
@@ -154,7 +154,7 @@ export default function Landing() {
 
           {/* Slide 4 */}
           <SwiperSlide>
-            <Link href="/apartments#portharcourt">
+            <Link href="/dashboard/apartments">
               <div className="cursor-pointer bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition transform hover:scale-105">
                 <div className="relative w-full h-48 md:h-56">
                   <Image
@@ -228,17 +228,17 @@ export default function Landing() {
                 {/* Horizontal scrollable gallery */}
                 <div className="flex justify-center gap-4 overflow-x-auto p-2 md:p-4">
                   <img
-                    src="/team1.jpg"
+                    src="/view1.jpg"
                     alt="Our Team 1"
                     className="w-40 h-32 md:w-56 md:h-40 object-cover rounded-xl shadow-md"
                   />
                   <img
-                    src="/team2.jpg"
+                    src="/view2.jpg"
                     alt="Our Team 2"
                     className="w-40 h-32 md:w-56 md:h-40 object-cover rounded-xl shadow-md"
                   />
                   <img
-                    src="/team3.jpg"
+                    src="/veiw3.jpg"
                     alt="Our Team 3"
                     className="w-40 h-32 md:w-56 md:h-40 object-cover rounded-xl shadow-md"
                   />
